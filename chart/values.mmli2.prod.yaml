@@ -7,7 +7,7 @@ ingress:
   annotations:
     kubernetes.io/tls-acme: "true"
     traefik.ingress.kubernetes.io/router.tls: "true"
-    traefik.ingress.kubernetes.io/router.middlewares: "openenzymedb-oed-cors-header@kubernetescrd,alphasynthesis-openenzymedb-prod-domain-redirect@kubernetescrd"
+    traefik.ingress.kubernetes.io/router.middlewares: "alphasynthesis-oed-cors-header@kubernetescrd,alphasynthesis-openenzymedb-prod-domain-redirect@kubernetescrd"
 
 controller:
   image: moleculemaker/openenzymedb-frontend:main
